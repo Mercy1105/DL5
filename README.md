@@ -12,6 +12,10 @@ This code builds a Deep Neural Network (DNN) using TensorFlow/Keras and uses Opt
 
 <img width="1062" height="697" alt="Screenshot 2026-09-08 141052" src="https://github.com/user-attachments/assets/62567b2a-ba38-4e46-8335-19c2f7594506" />
 
+<img width="681" height="220" alt="Screenshot 2026-09-08 141037" src="https://github.com/user-attachments/assets/ef419b41-5dc7-4d29-8359-efc4c60df595" />
+
+<img width="742" height="550" alt="Screenshot 2026-09-08 141022" src="https://github.com/user-attachments/assets/ad755b00-a47d-4a79-bc32-4a703e601825" />
+
 
 
 
